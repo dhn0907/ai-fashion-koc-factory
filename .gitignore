@@ -1,0 +1,7 @@
+.env
+.tools/
+__pycache__/
+*.pyc
+00_DROP_HERE/*.mp4
+00_DROP_HERE/*.mov
+outputs/
